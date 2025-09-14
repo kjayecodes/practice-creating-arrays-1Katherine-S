@@ -1,0 +1,9 @@
+// Task 1: Create arrays
+let groceryList = ["apples", "bananas", "carrots", "dates", "eggs"]; // List of grocery items
+let groceryPrices = [1.5, 3.99, 5.99]; // Prices in dollars
+
+// Task 2: Access and log the values
+console.log(groceryList); // Log the grocery list array
+console.log(groceryPrices); // Log the grocery prices array
+console.log(groceryList[0], groceryList[1], groceryList[4]); // Log first, second, and last items from groceryList
+console.log(groceryPrices[0], groceryPrices[1]); // Log first and second prices from groceryPrices
